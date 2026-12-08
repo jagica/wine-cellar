@@ -11,7 +11,8 @@ Personal wine cellar app for Android. Works fully offline: all data stays on the
 
 ## Build
 GitHub Actions builds the APK on every push to `main`
-(Actions → latest run → Artifacts → `Cellar-apk`). Install it on the phone and allow
+and publishes it as a Release: https://github.com/jagica/wine-cellar/releases/latest
+Download the .apk on the phone, open it, and allow
 "install unknown apps" for your browser or file manager.
 
 Local build (Android Studio, or Gradle 8.11 + Android SDK 35):

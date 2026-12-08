@@ -5,6 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write  # needed to publish the release
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,3 +33,14 @@ jobs:
         with:
           name: Cellar-apk
           path: Cellar-*.apk
+      - name: Publish release
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Cellar build ${{ github.run_number }}
+          body: |
+            Install: download the .apk below on your phone and open it.
+            Commit: ${{ github.sha }}
+          files: Cellar-*.apk
+          make_latest: true
