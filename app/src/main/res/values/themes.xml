@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Cellar" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#4A1426</item>
+        <item name="android:windowBackground">#FFFBF8</item>
+    </style>
+</resources>
