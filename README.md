@@ -20,3 +20,6 @@ Local build (Android Studio, or Gradle 8.11 + Android SDK 35):
 
 ## Tech
 Kotlin, Jetpack Compose, Room (SQLite), CameraX, ML Kit Text Recognition.
+
+## Author
+Jacques Gilbert ([jagica](https://github.com/jagica))
